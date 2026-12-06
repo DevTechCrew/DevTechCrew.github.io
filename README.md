@@ -8,6 +8,7 @@ Live at https://devtechcrew.github.io/ (GitHub Pages, from `main`). It is the on
 | Gummy Siege | `/gummysiege/` | `/gummysiege/privacy.html` |
 | Puff Crew | `/puffcrew/` | `/puffcrew/privacy.html` |
 | Ferro | `/ferro/` | `/ferro/privacy.html` |
+| Huddle (private, not on Play; not listed on the home page) | `/huddle/` | `/huddle/privacy.html` (the Google sign-in consent screen links here) |
 
 - **`app-ads.txt`** sits at the root and covers every game, because they all use one AdMob publisher (`pub-3623975265781826`). Each app's Play Console **developer website** must be `https://devtechcrew.github.io` for AdMob to find it.
 - **Adding a game:**
